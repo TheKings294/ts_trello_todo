@@ -23,7 +23,7 @@
     "vitest": "^4.0.9"
   },
   "dependencies": {
-    "class-validator": "^0.14.2",
+    "class-validator": "^0.15.1",
     "commander": "^14.0.2",
     "inquirer": "^13.0.1"
   },
